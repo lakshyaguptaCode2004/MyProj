@@ -1,0 +1,73 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data
+data/raw/*.csv
+data/raw/*.xlsx
+data/synthetic/*.csv
+data/processed/*.npy
+data/processed/*.pkl
+
+# Models
+models/**/*.pt
+models/**/*.pth
+models/**/*.zip
+models/**/*.pkl
+
+# Outputs
+outputs/figures/*.png
+outputs/figures/*.jpg
+outputs/tables/*.csv
+outputs/reports/*.pdf
+outputs/logs/*.log
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# OS
+*.DS_Store
+Thumbs.db

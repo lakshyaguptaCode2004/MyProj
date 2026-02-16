@@ -1,0 +1,74 @@
+# ===============================
+# Core ML / Deep Learning
+# ===============================
+torch
+tensorflow
+scikit-learn
+xgboost
+
+# ===============================
+# Reinforcement Learning
+# ===============================
+stable-baselines3
+gymnasium
+
+
+# ===============================
+# NLP
+# ===============================
+transformers
+sentence-transformers
+bertopic
+
+# ===============================
+# Time Series
+# ===============================
+statsmodels
+pmdarima
+
+# ===============================
+# Data Handling
+# ===============================
+pandas
+numpy
+scipy
+
+# ===============================
+# Visualization
+# ===============================
+matplotlib
+seaborn
+plotly
+streamlit
+
+# ===============================
+# API
+# ===============================
+fastapi
+uvicorn
+pydantic
+
+# ===============================
+# Explainability
+# ===============================
+shap
+captum
+
+# ===============================
+# Optimization
+# ===============================
+cvxpy
+
+# ===============================
+# Utilities
+# ===============================
+python-dotenv
+pyyaml
+joblib
+tqdm
+loguru
+
+# ===============================
+# Testing
+# ===============================
+pytest
